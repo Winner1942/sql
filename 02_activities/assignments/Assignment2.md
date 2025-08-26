@@ -54,7 +54,9 @@ The store wants to keep customer addresses. Propose two architectures for the CU
 **HINT:** search type 1 vs type 2 slowly changing dimensions. 
 
 ```
-Your answer...
+type 1 will overwrite the changes; therefore no history will be saved. It is very relliable and simple way to accomodate the store request
+
+type 2 will keep changes by adding a new customer any time there is update. Therefore, all previous addresses will be kept in the database. The database could keep information whether the address is the current address of the customer.
 ```
 
 ***
